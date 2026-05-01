@@ -1,0 +1,112 @@
+ls – List files and directories
+ls -l – Detailed list
+ls -a – Show hidden files
+cd – Change directory
+pwd – Show current directory
+mkdir – Create directory
+rmdir – Remove empty directory
+rm – Delete file/directory
+cp – Copy files
+mv – Move/rename files
+touch – Create empty file
+stat – File info
+tree – Directory structure
+basename – Extract filename
+dirname – Extract directory path
+📄 File Viewing & Editing
+cat – View file content
+tac – Reverse file content
+less – View file page by page
+more – Basic file viewer
+head – First lines of file
+tail – Last lines of file
+nano – Simple editor
+vim – Advanced editor
+gedit – GUI editor
+wc – Word/line count
+🔍 Search & Text Processing
+grep – Search text
+egrep – Extended grep
+fgrep – Fixed string search
+find – Find files
+locate – Fast file search
+which – Command location
+whereis – Binary/source location
+sort – Sort lines
+uniq – Remove duplicates
+cut – Extract columns
+awk – Text processing
+sed – Stream editor
+⚙️ System Information
+uname – System info
+hostname – System name
+uptime – System uptime
+whoami – Current user
+who – Logged-in users
+id – User ID info
+top – Process monitor
+htop – Interactive monitor
+free – Memory usage
+df – Disk usage
+du – Directory size
+lsblk – Block devices
+lscpu – CPU info
+🔐 Permissions & Ownership
+chmod – Change permissions
+chown – Change owner
+chgrp – Change group
+umask – Default permissions
+📦 Package Management (Debian/Ubuntu)
+apt update – Update package list
+apt upgrade – Upgrade packages
+apt install – Install package
+apt remove – Remove package
+apt search – Search package
+📡 Networking
+ping – Test connectivity
+ifconfig – Network config
+ip – Advanced network config
+netstat – Network stats
+ss – Socket statistics
+curl – Transfer data
+wget – Download files
+scp – Secure copy
+ssh – Remote login
+ftp – File transfer
+⚡ Process Management
+ps – Process list
+ps aux – Detailed process list
+kill – Kill process
+killall – Kill by name
+nice – Set priority
+renice – Change priority
+bg – Background process
+fg – Foreground process
+📦 Compression & Archives
+tar – Archive files
+gzip – Compress file
+gunzip – Decompress
+zip – Create zip
+unzip – Extract zip
+🧑‍💻 User Management
+useradd – Add user
+usermod – Modify user
+userdel – Delete user
+passwd – Change password
+groupadd – Add group
+🔄 Disk & File System
+mount – Mount filesystem
+umount – Unmount filesystem
+fsck – Check filesystem
+mkfs – Create filesystem
+🧰 Miscellaneous
+echo – Print text
+date – Show date/time
+cal – Calendar
+history – Command history
+alias – Create shortcuts
+clear – Clear terminal
+exit – Exit shell
+reboot – Restart system
+shutdown – Power off system
+
